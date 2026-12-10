@@ -1,6 +1,6 @@
 # Operation Cyber Watch: Build Your Own SOC
 
-Capstone report, ITMS 448. Wazuh and pfSense in a five-VM VirtualBox lab.
+Wazuh and pfSense in a five-VM VirtualBox lab.
 
 Prepared by Skye Jacobson. Lab work ran from 18 November to 2 December 2026. Submitted 12/2/2026.
 
